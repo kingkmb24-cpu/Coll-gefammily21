@@ -1,0 +1,26 @@
+{
+  "short_name": "school anne13",
+  "name": "school anne13 - Réseau Scolaire & Social",
+  "icons": [
+    {
+      "src": "/app-icon.jpg",
+      "type": "image/jpeg",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/app-icon.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#0284c7",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "description": "Application PWA officielle de la communauté CTSA Bukavu (RDC). Réseau social, cours, devoirs et messagerie instantanée.",
+  "categories": ["education", "social"]
+}

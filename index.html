@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>school anne13 - Réseau Scolaire & Social (Bukavu)</title>
+    
+    <!-- PWA Meta Tags & Manifest -->
+    <link rel="icon" type="image/jpeg" href="/app-icon.jpg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0284c7" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="school anne13" />
+    <link rel="apple-touch-icon" href="/app-icon.jpg" />
+    
+    <!-- Description & SEO -->
+    <meta name="description" content="Plateforme scolaire et réseau communautaire de CTSA Bukavu créé par Kevin Mugisho Bakenga Suédois." />
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased selection:bg-sky-500 selection:text-white overflow-x-hidden w-full max-w-full min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(reg => console.log('PWA Service Worker enregistré avec succès:', reg.scope))
+            .catch(err => console.log('Échec de l’enregistrement du Service Worker:', err));
+        });
+      }
+    </script>
+  </body>
+</html>
+
+
